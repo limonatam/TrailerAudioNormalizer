@@ -1,0 +1,7 @@
+Id: TrailerAudioNormalizer_c2f5e8da-8e73-4a4f-a442-afb2bd31c4e7
+Name: 'Trailer Audio Normalizer'
+Author: Ataberk
+Version: 1.1
+Module: TrailerAudioNormalizer.dll
+Type: GenericPlugin
+Icon: icon.png
