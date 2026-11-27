@@ -1,0 +1,16 @@
+# Add-on manifest - submit this file with a pull request to
+# https://github.com/JosefNemec/PlayniteAddonDatabase (folder: addons/generic)
+AddonId: TrailerAudioNormalizer_c2f5e8da-8e73-4a4f-a442-afb2bd31c4e7
+Type: Generic
+Name: 'Trailer Audio Normalizer'
+Author: Ataberk
+ShortDescription: 'Normalizes the audio of trailers downloaded by Extra Metadata Loader with ffmpeg, so they match your normalized game music.'
+Description: |
+  - Normalizes the audio of trailers downloaded by Extra Metadata Loader using ffmpeg loudnorm.
+  - Video stream is copied, only audio is re-encoded.
+  - Target loudness, true peak, LRA and bitrate are configurable.
+  - Runs only when started from the menu. Requires ffmpeg.
+IconUrl: https://raw.githubusercontent.com/limonatam/TrailerAudioNormalizer/main/src/icon.png
+InstallerManifestUrl: https://raw.githubusercontent.com/limonatam/TrailerAudioNormalizer/main/manifests/installer.yaml
+SourceUrl: https://github.com/limonatam/TrailerAudioNormalizer
+Tags: ['trailer', 'video', 'audio', 'ffmpeg', 'loudness', 'utility']

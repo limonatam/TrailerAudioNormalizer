@@ -1,0 +1,11 @@
+# Installer manifest - stays in YOUR repository.
+# Its raw URL goes into InstallerManifestUrl of addon.yaml.
+# Add a new entry at the top of Packages for every release.
+AddonId: TrailerAudioNormalizer_c2f5e8da-8e73-4a4f-a442-afb2bd31c4e7
+Packages:
+  - Version: 1.1
+    RequiredApiVersion: 6.11.0
+    ReleaseDate: 2026-11-27
+    PackageUrl: https://github.com/limonatam/TrailerAudioNormalizer/releases/download/v1.1/TrailerAudioNormalizer_c2f5e8da-8e73-4a4f-a442-afb2bd31c4e7_1_1.pext
+    Changelog:
+      - Initial release
